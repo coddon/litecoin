@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>All Book Guides | Sort By Cravings</title>
+  <meta
+    name="description"
+    content="Browse all 20 Sort By Cravings book guides and filter by mood, heat, and vibe to find your next read faster."
+  />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="base.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="header" id="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo-link" aria-label="Sort By Cravings Home">
+        <div class="logo-icon">
+          <svg width="40" height="40" viewBox="0 0 40 40" fill="none" aria-hidden="true"
+               aria-label="Sort By Cravings">
+            <rect x="2" y="2" width="36" height="36" rx="18" stroke="#b8860b" stroke-width="1.5" fill="none" />
+            <path d="M10 27V14c0-1 .5-2 1.5-2.5C13 11 16 11 20 13c4-2 7-2 8.5-1.5 1 .5 1.5 1.5 1.5 2.5v13"
+                  stroke="#6f2d38" stroke-width="1.8" fill="none" stroke-linecap="round" />
+            <line x1="12" y1="13" x2="20" y2="27" stroke="#6f2d38" stroke-width="1.5" stroke-linecap="round" />
+            <circle cx="20" cy="10" r="2.5" fill="#b8860b" opacity="0.9" />
+            <circle cx="20" cy="10" r="5" stroke="#b8860b" stroke-width="0.8" fill="none" opacity="0.4" />
+            <circle cx="20" cy="10" r="7.5" stroke="#b8860b" stroke-width="0.5" fill="none" opacity="0.2" />
+          </svg>
+        </div>
+        <div>
+          <div class="logo-text">Sort By Cravings</div>
+          <div class="logo-tagline">Find books by feeling</div>
+        </div>
+      </a>
+      <nav class="nav-desktop" aria-label="Main navigation">
+        <a href="index.html#moods" class="nav-link">Browse by Mood</a>
+        <a href="index.html#featured" class="nav-link">Featured Books</a>
+        <a href="index.html#paths" class="nav-link">Discovery Paths</a>
+        <a href="books.html" class="nav-link">All Books</a>
+        <a href="index.html#faq" class="nav-link">FAQ</a>
+        <a href="index.html#newsletter" class="nav-cta">Get Weekly Recs</a>
+      </nav>
+      <div class="header-actions">
+        <button class="dark-mode-toggle" id="dark-mode-btn" aria-label="Toggle dark mode" title="Toggle dark mode">
+          <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none"
+               stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none"
+               stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        <button class="mobile-menu-btn" aria-label="Open menu"
+                onclick="document.getElementById('mobile-nav').classList.add('is-open')">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+               stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <!-- Mobile Nav -->
+  <div class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+    <div class="mobile-nav-header">
+      <button class="mobile-nav-close" aria-label="Close menu"
+              onclick="document.getElementById('mobile-nav').classList.remove('is-open')">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+             stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+    <nav class="mobile-nav-links">
+      <a href="index.html#moods" onclick="document.getElementById('mobile-nav').classList.remove('is-open')">Browse by Mood</a>
+      <a href="index.html#featured" onclick="document.getElementById('mobile-nav').classList.remove('is-open')">Featured Books</a>
+      <a href="index.html#paths" onclick="document.getElementById('mobile-nav').classList.remove('is-open')">Discovery Paths</a>
+      <a href="books.html" onclick="document.getElementById('mobile-nav').classList.remove('is-open')">All Books</a>
+      <a href="index.html#faq" onclick="document.getElementById('mobile-nav').classList.remove('is-open')">FAQ</a>
+      <a href="index.html#newsletter" onclick="document.getElementById('mobile-nav').classList.remove('is-open')">Get Weekly Recs</a>
+    </nav>
+  </div>
+  <main>
+    <!-- INTRO -->
+    <section class="section" aria-labelledby="books-heading">
+      <div class="container">
+        <div class="reveal">
+          <div class="section-label">Sort by craving, not genre</div>
+          <h1 id="books-heading" class="section-heading">
+            Filter all 20 guides by mood, heat, and vibe.
+          </h1>
+          <p class="section-desc">
+            Toggle what you're craving right now and watch the list reshape
+            around mood, spice, pacing, and emotional weight.
+          </p>
+        </div>
+      </div>
+    </section>
+    <!-- FILTER BAR -->
+    <section class="section" aria-label="Book filters">
+      <div class="container">
+        <div class="books-filter reveal">
+          <!-- Mood -->
+          <div class="books-filter-group">
+            <span class="books-filter-label">Mood</span>
+            <div class="books-filter-chips" id="filter-mood">
+              <button type="button" class="filter-chip filter-chip--active" data-mood="">Any</button>
+              <button type="button" class="filter-chip" data-mood="dark">Dark &amp; intense</button>
+              <button type="button" class="filter-chip" data-mood="romantic">Swoony &amp; romantic</button>
+              <button type="button" class="filter-chip" data-mood="cozy">Cozy &amp; comforting</button>
+              <button type="button" class="filter-chip" data-mood="epic">Epic &amp; addictive</button>
+              <button type="button" class="filter-chip" data-mood="emotional">Emotional gut-punch</button>
+              <button type="button" class="filter-chip" data-mood="thriller">Twisty thriller</button>
+            </div>
+          </div>
+          <!-- Heat -->
+          <div class="books-filter-group">
+            <span class="books-filter-label">Heat level</span>
+            <div class="books-filter-chips" id="filter-heat">
+              <button type="button" class="filter-chip filter-chip--active" data-heat="">Any</button>
+              <button type="button" class="filter-chip" data-heat="none">0–1</button>
+              <button type="button" class="filter-chip" data-heat="low">1–2</button>
+              <button type="button" class="filter-chip" data-heat="moderate">3</button>
+              <button type="button" class="filter-chip" data-heat="high">4–5</button>
+            </div>
+          </div>
+          <!-- Extras -->
+          <div class="books-filter-group">
+            <span class="books-filter-label">Extras</span>
+            <div class="books-filter-chips" id="filter-extra">
+              <button type="button" class="filter-chip filter-chip--toggle" data-extra="ya">YA</button>
+              <button type="button" class="filter-chip filter-chip--toggle" data-extra="adult">Adult</button>
+              <button type="button" class="filter-chip filter-chip--toggle" data-extra="series">Series</button>
+              <button type="button" class="filter-chip filter-chip--toggle" data-extra="standalone">Standalone-feel</button>
+              <button type="button" class="filter-chip filter-chip--toggle" data-extra="sports">Sports romance</button>
+              <button type="button" class="filter-chip filter-chip--toggle" data-extra="thriller">Thriller</button>
+            </div>
+          </div>
+          <!-- Meta -->
+          <div class="books-filter-meta">
+            <span id="books-filter-count" class="books-filter-count">
+              Showing all 20 guides
+            </span>
+            <button type="button" class="books-filter-reset" id="books-filter-reset">
+              Clear filters
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- GRID -->
+    <section class="all-guides-section" aria-label="All book guides">
+      <div class="container">
+        <div class="all-guides-grid" id="books-grid">
+          <!-- 20 guide cards -->
+          <a href="books/the-hunger-games" class="guide-card"
+             data-mood="epic,dark"
+             data-heat="moderate"
+             data-tags="ya,series,dystopian,fast,survival">
+            <span class="guide-card-title">The Hunger Games</span>
+            <span class="guide-card-author">Suzanne Collins</span>
+            <span class="guide-card-vibe">Survival love triangle dystopian</span>
+          </a>
+          <a href="books/twilight" class="guide-card"
+             data-mood="romantic,dark"
+             data-heat="low"
+             data-tags="ya,series,paranormal,slowburn">
+            <span class="guide-card-title">Twilight</span>
+            <span class="guide-card-author">Stephenie Meyer</span>
+            <span class="guide-card-vibe">Forbidden love vampire atmospheric</span>
+          </a>
+          <a href="books/the-seven-husbands-of-evelyn-hugo" class="guide-card"
+             data-mood="emotional"
+             data-heat="moderate"
+             data-tags="adult,standalone,literary,historical">
+            <span class="guide-card-title">The Seven Husbands of Evelyn Hugo</span>
+            <span class="guide-card-author">Taylor Jenkins Reid</span>
+            <span class="guide-card-vibe">Old Hollywood hidden love emotional</span>
+          </a>
+          <a href="books/divergent" class="guide-card"
+             data-mood="epic"
+             data-heat="low"
+             data-tags="ya,series,dystopian,fast">
+            <span class="guide-card-title">Divergent</span>
+            <span class="guide-card-author">Veronica Roth</span>
+            <span class="guide-card-vibe">Factions identity fast-paced action</span>
+          </a>
+          <a href="books/it-ends-with-us" class="guide-card"
+             data-mood="emotional,dark"
+             data-heat="moderate"
+             data-tags="adult,standalone,contemporary,heavy">
+            <span class="guide-card-title">It Ends with Us</span>
+            <span class="guide-card-author">Colleen Hoover</span>
+            <span class="guide-card-vibe">Contemporary romance emotional heavy themes</span>
+          </a>
+          <a href="books/fifty-shades-of-grey" class="guide-card"
+             data-mood="dark,romantic"
+             data-heat="high"
+             data-tags="adult,series,erotic,billionaire">
+            <span class="guide-card-title">Fifty Shades of Grey</span>
+            <span class="guide-card-author">E.L. James</span>
+            <span class="guide-card-vibe">High spice billionaire power dynamics</span>
+          </a>
+          <a href="books/the-housemaid" class="guide-card"
+             data-mood="thriller,dark"
+             data-heat="none"
+             data-tags="adult,standalone,thriller,twisty">
+            <span class="guide-card-title">The Housemaid</span>
+            <span class="guide-card-author">Freida McFadden</span>
+            <span class="guide-card-vibe">Psychological thriller twists suspense</span>
+          </a>
+          <a href="books/twisted-love" class="guide-card"
+             data-mood="dark,romantic"
+             data-heat="high"
+             data-tags="adult,series,romance,possessive">
+            <span class="guide-card-title">Twisted Love</span>
+            <span class="guide-card-author">Ana Huang</span>
+            <span class="guide-card-vibe">Dark romance possessive hero brother's best friend</span>
+          </a>
+          <a href="books/red-queen" class="guide-card"
+             data-mood="epic"
+             data-heat="none"
+             data-tags="ya,series,fantasy,rebellion">
+            <span class="guide-card-title">Red Queen</span>
+            <span class="guide-card-author">Victoria Aveyard</span>
+            <span class="guide-card-vibe">YA fantasy rebellion powers</span>
+          </a>
+          <a href="books/catching-fire" class="guide-card"
+             data-mood="epic,dark"
+             data-heat="moderate"
+             data-tags="ya,series,dystopian,fast,sequel">
+            <span class="guide-card-title">Catching Fire</span>
+            <span class="guide-card-author">Suzanne Collins</span>
+            <span class="guide-card-vibe">Sequel stakes arena return political tension</span>
+          </a>
+          <a href="books/mockingjay" class="guide-card"
+             data-mood="epic,emotional"
+             data-heat="low"
+             data-tags="ya,series,dystopian,war,finale">
+            <span class="guide-card-title">Mockingjay</span>
+            <span class="guide-card-author">Suzanne Collins</span>
+            <span class="guide-card-vibe">War revolution emotional devastation</span>
+          </a>
+          <a href="books/new-moon" class="guide-card"
+             data-mood="emotional,romantic"
+             data-heat="low"
+             data-tags="ya,series,paranormal,heartbreak">
+            <span class="guide-card-title">New Moon</span>
+            <span class="guide-card-author">Stephenie Meyer</span>
+            <span class="guide-card-vibe">Heartbreak werewolves longing</span>
+          </a>
+          <a href="books/eclipse" class="guide-card"
+             data-mood="dark,epic,romantic"
+             data-heat="low"
+             data-tags="ya,series,paranormal,lovetriangle">
+            <span class="guide-card-title">Eclipse</span>
+            <span class="guide-card-author">Stephenie Meyer</span>
+            <span class="guide-card-vibe">Love triangle danger impossible choices</span>
+          </a>
+          <a href="books/breaking-dawn" class="guide-card"
+             data-mood="epic,romantic"
+             data-heat="moderate"
+             data-tags="ya,series,paranormal,finale,foundfamily">
+            <span class="guide-card-title">Breaking Dawn</span>
+            <span class="guide-card-author">Stephenie Meyer</span>
+            <span class="guide-card-vibe">Transformation epic finale found family</span>
+          </a>
+          <a href="books/city-of-bones" class="guide-card"
+             data-mood="epic,dark"
+             data-heat="low"
+             data-tags="ya,series,urbanfantasy,hiddenworld">
+            <span class="guide-card-title">City of Bones</span>
+            <span class="guide-card-author">Cassandra Clare</span>
+            <span class="guide-card-vibe">Shadowhunters urban fantasy hidden world</span>
+          </a>
+          <a href="books/insurgent" class="guide-card"
+             data-mood="epic"
+             data-heat="low"
+             data-tags="ya,series,dystopian,sequel">
+            <span class="guide-card-title">Insurgent</span>
+            <span class="guide-card-author">Veronica Roth</span>
+            <span class="guide-card-vibe">Faction collapse moral conflict sequel tension</span>
+          </a>
+          <a href="books/icebreaker" class="guide-card"
+             data-mood="romantic,cozy"
+             data-heat="high"
+             data-tags="adult,standalone,sports,hockey,forcedproximity">
+            <span class="guide-card-title">Icebreaker</span>
+            <span class="guide-card-author">Hannah Grace</span>
+            <span class="guide-card-vibe">Sports romance hockey forced proximity</span>
+          </a>
+          <a href="books/the-housemaids-secret" class="guide-card"
+             data-mood="thriller,dark"
+             data-heat="none"
+             data-tags="adult,series,thriller,twisty">
+            <span class="guide-card-title">The Housemaid's Secret</span>
+            <span class="guide-card-author">Freida McFadden</span>
+            <span class="guide-card-vibe">Thriller sequel dark secrets suspense</span>
+          </a>
+          <a href="books/the-love-hypothesis" class="guide-card"
+             data-mood="romantic,cozy"
+             data-heat="moderate"
+             data-tags="adult,standalone,stem,fake-dating">
+            <span class="guide-card-title">The Love Hypothesis</span>
+            <span class="guide-card-author">Ali Hazelwood</span>
+            <span class="guide-card-vibe">Fake dating STEM romance slow burn</span>
+          </a>
+          <a href="books/the-notebook" class="guide-card"
+             data-mood="emotional,romantic"
+             data-heat="low"
+             data-tags="adult,standalone,classic,tearjerker">
+            <span class="guide-card-title">The Notebook</span>
+            <span class="guide-card-author">Nicholas Sparks</span>
+            <span class="guide-card-vibe">Classic romance devotion tearjerker</span>
+          </a>
+        </div>
+        <p id="books-empty" class="books-empty" hidden>
+          No guides match that combo yet. Try easing a filter or two.
+        </p>
+      </div>
+    </section>
+  </main>
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">Sort By Cravings</div>
+        <p class="footer-brand-desc">
+          A book discovery engine built around mood, heat, and fit — not just star ratings.
+        </p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-copyright">
+        © 2026 Sort By Cravings. All rights reserved.
+      </div>
+    </div>
+  </footer>
+  <script>
+    // Dark mode toggle
+    (function () {
+      const html = document.documentElement;
+      const btn = document.getElementById('dark-mode-btn');
+      const PREF_KEY = 'sbc-theme';
+      function applyTheme(theme) {
+        if (theme === 'dark') {
+          html.classList.add('dark');
+        } else {
+          html.classList.remove('dark');
+        }
+      }
+      const stored = window.localStorage.getItem(PREF_KEY);
+      if (stored) applyTheme(stored);
+      btn.addEventListener('click', () => {
+        const isDark = html.classList.toggle('dark');
+        window.localStorage.setItem(PREF_KEY, isDark ? 'dark' : 'light');
+      });
+    })();
+    // Header scroll shadow
+    (function () {
+      const header = document.getElementById('site-header');
+      window.addEventListener('scroll', () => {
+        if (window.scrollY > 8) header.classList.add('header--scrolled');
+        else header.classList.remove('header--scrolled');
+      });
+    })();
+    // Reveal animations
+    (function () {
+      const reveals = document.querySelectorAll('.reveal');
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.15 }
+      );
+      reveals.forEach((el) => observer.observe(el));
+    })();
+    // Books filters with URL support
+    (function () {
+      const grid = document.getElementById('books-grid');
+      const cards = Array.from(grid.querySelectorAll('.guide-card'));
+      const countEl = document.getElementById('books-filter-count');
+      const emptyEl = document.getElementById('books-empty');
+      const resetBtn = document.getElementById('books-filter-reset');
+      let currentMood = '';
+      let currentHeat = '';
+      const currentExtras = new Set();
+      function setSingleSelection(containerId, attr, newValue) {
+        document.querySelectorAll('#' + containerId + ' .filter-chip').forEach((chip) => {
+          const val = chip.getAttribute(attr) || '';
+          chip.classList.toggle('filter-chip--active', val === newValue);
+        });
+      }
+      function updateFilters() {
+        let visibleCount = 0;
+        cards.forEach((card) => {
+          const moods = (card.dataset.mood || '')
+            .split(',')
+            .map((m) => m.trim())
+            .filter(Boolean);
+          const heat = (card.dataset.heat || '').trim();
+          const tags = (card.dataset.tags || '')
+            .split(',')
+            .map((t) => t.trim())
+            .filter(Boolean);
+          const moodMatch = !currentMood || moods.includes(currentMood);
+          const heatMatch = !currentHeat || heat === currentHeat;
+          const extrasMatch =
+            currentExtras.size === 0 ||
+            Array.from(currentExtras).every((tag) => tags.includes(tag));
+          const show = moodMatch && heatMatch && extrasMatch;
+          card.style.display = show ? '' : 'none';
+          if (show) visibleCount += 1;
+        });
+        if (visibleCount === 20) {
+          countEl.textContent = 'Showing all 20 guides';
+        } else if (visibleCount === 0) {
+          countEl.textContent = 'No guides match that combo';
+        } else {
+          countEl.textContent = `Showing ${visibleCount} guide${visibleCount === 1 ? '' : 's'}`;
+        }
+        emptyEl.hidden = visibleCount !== 0;
+      }
+      function readInitialFiltersFromUrl() {
+        const params = new URLSearchParams(window.location.search);
+        const moodParam = (params.get('mood') || '').trim();
+        const heatParam = (params.get('heat') || '').trim();
+        const extraParam = (params.get('extra') || '').trim();
+        if (moodParam) {
+          currentMood = moodParam;
+          setSingleSelection('filter-mood', 'data-mood', currentMood);
+        } else {
+          setSingleSelection('filter-mood', 'data-mood', '');
+        }
+        if (heatParam) {
+          currentHeat = heatParam;
+          setSingleSelection('filter-heat', 'data-heat', currentHeat);
+        } else {
+          setSingleSelection('filter-heat', 'data-heat', '');
+        }
+        if (extraParam) {
+          extraParam
+            .split(',')
+            .map((t) => t.trim())
+            .filter(Boolean)
+            .forEach((tag) => {
+              currentExtras.add(tag);
+              const chip = document.querySelector(
+                `#filter-extra .filter-chip--toggle[data-extra="${tag}"]`
+              );
+              if (chip) chip.classList.add('filter-chip--active');
+            });
+        }
+      }
+      document.getElementById('filter-mood').addEventListener('click', (e) => {
+        const chip = e.target.closest('.filter-chip');
+        if (!chip) return;
+        currentMood = chip.getAttribute('data-mood') || '';
+        setSingleSelection('filter-mood', 'data-mood', currentMood);
+        updateFilters();
+      });
+      document.getElementById('filter-heat').addEventListener('click', (e) => {
+        const chip = e.target.closest('.filter-chip');
+        if (!chip) return;
+        currentHeat = chip.getAttribute('data-heat') || '';
+        setSingleSelection('filter-heat', 'data-heat', currentHeat);
+        updateFilters();
+      });
+      document.getElementById('filter-extra').addEventListener('click', (e) => {
+        const chip = e.target.closest('.filter-chip--toggle');
+        if (!chip) return;
+        const tag = chip.getAttribute('data-extra');
+        if (currentExtras.has(tag)) {
+          currentExtras.delete(tag);
+          chip.classList.remove('filter-chip--active');
+        } else {
+          currentExtras.add(tag);
+          chip.classList.add('filter-chip--active');
+        }
+        updateFilters();
+      });
+      resetBtn.addEventListener('click', () => {
+        currentMood = '';
+        currentHeat = '';
+        currentExtras.clear();
+        setSingleSelection('filter-mood', 'data-mood', '');
+        setSingleSelection('filter-heat', 'data-heat', '');
+        document.querySelectorAll('.filter-chip--toggle').forEach((chip) => {
+          chip.classList.remove('filter-chip--active');
+        });
+        if (window.history && window.history.replaceState) {
+          const url = window.location.pathname;
+          window.history.replaceState({}, '', url);
+        }
+        updateFilters();
+      });
+      readInitialFiltersFromUrl();
+      updateFilters();
+    })();
+  </script>
+</body>
+</html>
